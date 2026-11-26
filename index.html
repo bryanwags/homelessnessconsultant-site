@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homelessness Consultancy Ltd — Now Closed</title>
+  <meta name="description" content="Homelessness Consultancy Ltd has now closed and is no longer taking on training, consultancy or S.202 review work.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Homelessness Consultancy Ltd — Now Closed">
+  <meta property="og:description" content="Homelessness Consultancy Ltd has now closed. Thank you to every local authority and organisation I've worked with.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.homelessnessconsultant.com/">
+  <meta property="og:image" content="https://www.homelessnessconsultant.com/apple-touch-icon.png">
+  <meta name="theme-color" content="#f6f4ef">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #232323;
+      --ink-soft: #55534e;
+      --ink-faint: #8a877f;
+      --paper: #f6f4ef;
+      --card: #ffffff;
+      --line: #e4e0d7;
+      --focus: #232323;
+      --ok: #2f6b4f;
+      --err: #a3352b;
+      --serif: "Newsreader", Georgia, "Times New Roman", serif;
+      --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: clamp(40px, 8vw, 96px) 24px 48px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(40px, 6vw, 72px);
+    }
+    @media (min-width: 900px) {
+      main { grid-template-columns: 1.05fr 1fr; align-items: start; }
+      .intro { position: sticky; top: 96px; }
+    }
+
+    .logo { width: 104px; height: auto; display: block; margin-bottom: clamp(36px, 6vw, 56px); }
+    .eyebrow {
+      font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+      color: var(--ink-faint); margin: 0 0 18px;
+      display: flex; align-items: center; gap: 12px;
+    }
+    .eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--ink-faint); }
+    h1 {
+      font-family: var(--serif); font-weight: 400;
+      font-size: clamp(40px, 6.2vw, 64px); line-height: 1.04; letter-spacing: -.02em;
+      margin: 0 0 28px;
+    }
+    h1 em { font-style: italic; }
+    .message p { font-size: 18px; color: var(--ink-soft); margin: 0 0 18px; max-width: 34em; }
+    .message p.lead { color: var(--ink); }
+    .signoff { margin-top: 32px; font-family: var(--serif); font-size: 22px; font-style: italic; }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: clamp(24px, 4vw, 40px);
+      box-shadow: 0 1px 2px rgba(35,35,35,.04), 0 12px 40px -16px rgba(35,35,35,.12);
+    }
+    .card h2 { font-family: var(--serif); font-weight: 500; font-size: 28px; margin: 0 0 6px; letter-spacing: -.01em; }
+    .card .sub { color: var(--ink-faint); font-size: 15px; margin: 0 0 28px; }
+
+    .field { margin-bottom: 18px; }
+    .row { display: grid; grid-template-columns: 1fr; gap: 0 16px; }
+    @media (min-width: 560px) { .row { grid-template-columns: 1fr 1fr; } }
+    label { display: block; font-size: 13px; font-weight: 500; margin-bottom: 6px; }
+    label .opt { color: var(--ink-faint); font-weight: 400; }
+    input, textarea {
+      width: 100%; font: inherit; font-size: 16px; color: var(--ink);
+      background: #fbfaf7; border: 1px solid var(--line); border-radius: 10px;
+      padding: 12px 14px; transition: border-color .15s, box-shadow .15s, background .15s;
+    }
+    textarea { min-height: 150px; resize: vertical; }
+    input:hover, textarea:hover { border-color: #cfcabe; }
+    input:focus, textarea:focus {
+      outline: none; background: #fff; border-color: var(--focus);
+      box-shadow: 0 0 0 3px rgba(35,35,35,.08);
+    }
+    .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+    button {
+      appearance: none; border: 0; cursor: pointer;
+      width: 100%; margin-top: 8px; padding: 14px 20px;
+      font: inherit; font-weight: 500; font-size: 15px; letter-spacing: .01em;
+      background: var(--ink); color: #fff; border-radius: 10px;
+      transition: transform .1s, opacity .15s, background .15s;
+    }
+    button:hover { background: #000; }
+    button:active { transform: translateY(1px); }
+    button:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+    button[disabled] { opacity: .6; cursor: progress; }
+
+    .status { margin: 16px 0 0; font-size: 15px; min-height: 1px; }
+    .status.err { color: var(--err); }
+    .thanks { text-align: center; padding: 24px 0 8px; }
+    .thanks .tick {
+      width: 52px; height: 52px; border-radius: 50%; margin: 0 auto 18px;
+      display: grid; place-items: center; background: #eef4f0; color: var(--ok);
+    }
+    .thanks h2 { margin-bottom: 8px; }
+    .thanks p { color: var(--ink-soft); margin: 0; }
+
+    footer {
+      width: 100%; max-width: 1080px; margin: 0 auto;
+      padding: 28px 24px 40px;
+      display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center;
+      border-top: 1px solid var(--line);
+      font-size: 14px; color: var(--ink-faint);
+    }
+    footer a {
+      color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; font-weight: 500;
+    }
+    footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    footer svg { width: 18px; height: 18px; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .intro, .card { animation: rise .7s cubic-bezier(.2,.7,.2,1) both; }
+      .card { animation-delay: .12s; }
+      @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="intro">
+      <img class="logo" src="logo.svg" alt="BWA — Bryan Wagner-Adair" width="104" height="82">
+      <p class="eyebrow">Homelessness Consultancy Ltd</p>
+      <h1>Thank you, <em>and goodbye.</em></h1>
+      <div class="message">
+        <p class="lead">Due to taking on a new role, Homelessness Consultancy Ltd has now closed and I am no longer taking on training, consultancy or S.202 review work.</p>
+        <p>Thank you to every local authority and organisation I've had the privilege of working with.</p>
+        <p>If you need to get in touch, please use the form below.</p>
+        <p class="signoff">Bryan Wagner-Adair</p>
+      </div>
+    </section>
+
+    <section class="card" id="contact" aria-labelledby="contact-title">
+      <div id="form-wrap">
+        <h2 id="contact-title">Get in touch</h2>
+        <p class="sub">I'll reply as soon as I can.</p>
+        <form id="contact-form" action="https://formspree.io/f/mdegbrkq" method="POST" novalidate>
+          <div class="row">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="organisation">Organisation <span class="opt">(optional)</span></label>
+            <input id="organisation" name="organisation" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <input type="hidden" name="_subject" value="New message from homelessnessconsultant.com">
+          <div class="hp" aria-hidden="true">
+            <label for="_gotcha">Leave this empty</label>
+            <input id="_gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <button type="submit" id="submit">Send message</button>
+          <p class="status" id="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; <span id="year">2026</span> Bryan Wagner-Adair</span>
+    <a href="https://www.linkedin.com/in/bryanwagneradair/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+      Connect on LinkedIn
+    </a>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const form = document.getElementById('contact-form');
+    const btn = document.getElementById('submit');
+    const status = document.getElementById('status');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      status.textContent = '';
+      status.className = 'status';
+
+      if (!form.checkValidity()) {
+        const bad = form.querySelector(':invalid');
+        status.textContent = bad && bad.type === 'email'
+          ? 'Please enter a valid email address.'
+          : 'Please fill in your name, email and message.';
+        status.classList.add('err');
+        if (bad) bad.focus();
+        return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = 'Sending…';
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
+        if (!res.ok) throw new Error('Request failed');
+        document.getElementById('form-wrap').innerHTML =
+          '<div class="thanks" role="status">' +
+          '<div class="tick"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>' +
+          '<h2>Message sent</h2><p>Thank you for getting in touch.</p></div>';
+      } catch (err) {
+        status.textContent = 'Sorry, something went wrong. Please try again in a moment.';
+        status.classList.add('err');
+        btn.disabled = false;
+        btn.textContent = 'Send message';
+      }
+    });
+  </script>
+</body>
+</html>
