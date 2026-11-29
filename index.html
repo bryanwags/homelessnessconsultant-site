@@ -79,6 +79,21 @@
     .message p.lead { color: var(--ink); }
     .signoff { margin-top: 32px; font-family: var(--serif); font-size: 22px; font-style: italic; }
 
+    .linkedin {
+      display: inline-flex; align-items: center; gap: 10px;
+      margin-top: 28px; padding: 12px 18px;
+      border: 1px solid #d6d1c6; border-radius: 999px;
+      color: var(--ink); text-decoration: none;
+      font-size: 15px; font-weight: 500;
+      background: transparent;
+      transition: border-color .15s, background .15s;
+    }
+    .linkedin svg { width: 18px; height: 18px; color: #0a66c2; flex: none; }
+    .linkedin .arrow { transition: transform .15s; }
+    .linkedin:hover { border-color: var(--ink); background: #fff; }
+    .linkedin:hover .arrow { transform: translateX(3px); }
+    .linkedin:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+
     .card {
       background: var(--card);
       border: 1px solid var(--line);
@@ -86,7 +101,7 @@
       padding: clamp(24px, 4vw, 40px);
       box-shadow: 0 1px 2px rgba(35,35,35,.04), 0 12px 40px -16px rgba(35,35,35,.12);
     }
-    .card h2 { font-family: var(--serif); font-weight: 500; font-size: 28px; margin: 0 0 6px; letter-spacing: -.01em; }
+    .card h2 { font-family: var(--serif); font-weight: 500; font-size: 28px; margin: 0 0 24px; letter-spacing: -.01em; }
     .card .sub { color: var(--ink-faint); font-size: 15px; margin: 0 0 28px; }
 
     .field { margin-bottom: 18px; }
@@ -161,12 +176,16 @@
         <p>If you need to get in touch, please use the form on this page.</p>
         <p class="signoff">Bryan Wagner-Adair</p>
       </div>
+      <a class="linkedin" href="https://www.linkedin.com/in/bryanwagneradair/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span>Connect with me on LinkedIn</span>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
     </section>
 
     <section class="card" id="contact" aria-labelledby="contact-title">
       <div id="form-wrap">
         <h2 id="contact-title">Get in touch</h2>
-        <p class="sub">I'll reply as soon as I can.</p>
         <form id="contact-form" action="https://formspree.io/f/mdegbrkq" method="POST" novalidate>
           <div class="row">
             <div class="field">
@@ -200,10 +219,6 @@
 
   <footer>
     <span>&copy; <span id="year">2026</span> Bryan Wagner-Adair</span>
-    <a href="https://www.linkedin.com/in/bryanwagneradair/" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-      Connect on LinkedIn
-    </a>
   </footer>
 
   <script>
